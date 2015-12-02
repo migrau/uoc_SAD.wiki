@@ -2,16 +2,16 @@ Aqui podemos ir escribiendo resultados, etc.
 
 ## Descripción de variables
 
-*LOCALIDAD	
-*CV	
-*CD4	
-*SEXO	
-*ESTADO	
-*edad	
-*nacionalidad	
-*SUBTIPO	
-*MUTACIONESPAÑA
-*RESISTENCIA	MUTACIONESPAÑA
+* LOCALIDAD	
+* CV	
+* CD4	
+* SEXO	
+* ESTADO	
+* edad	
+* nacionalidad	
+* SUBTIPO	
+* MUTACIONESPAÑA
+* RESISTENCIA	MUTACIONESPAÑA
 
 ## Preguntas objetivo
 
