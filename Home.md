@@ -1,4 +1,4 @@
-Aqui podemos ir escribiendo resultados, etc.
+Aqui podemos ir escribiendo información preliminar, antes de escribirla en el informe final *Rscripts/SAD_trabajoGrupo.Rmd*
 
 ## Descripción de variables
 
